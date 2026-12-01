@@ -27,7 +27,7 @@ export class DenverComponent implements OnInit, AfterViewInit {
   public productSlider6ItemMargin = data.productSlider6ItemMargin;
 
   // ---- TOP FEATURED SECTION (Section 1 ~ line 117 in HTML) ----
-  public topFeaturedIds: number[] = [6832, 6834, 6851, 6835];
+  public topFeaturedIds: number[] = [1849, 1864, 1867, 1857];
 
   // ---- BOTTOM FEATURED COLLECTION (Section 2 ~ line 213 in HTML) ----
   public bottomFeaturedIds: number[] = [1417, 1421, 1457, 1459];
